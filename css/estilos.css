@@ -1,0 +1,373 @@
+
+:root {
+    --rosa: #f7b4c6;
+    --rosa-hover: #f28dac;
+    --gris-claro: #f8f8f8;
+    --gris-texto: #333;
+    --texto-sec: #666;
+    --blanco: #fff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: var(--gris-claro);
+    color: var(--gris-texto);
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: var(--blanco);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--rosa);
+}
+
+header nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: var(--gris-texto);
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+header nav a:hover {
+    color: var(--rosa);
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 400px;
+    background: linear-gradient(135deg, #ffe6f0, #fff);
+    text-align: center;
+    margin: 40px 50px;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.hero-text h1 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: var(--texto-sec);
+    margin-bottom: 25px;
+}
+
+.hero-buttons a {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 12px 25px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-principal {
+    background: var(--rosa);
+    color: var(--blanco);
+}
+
+.btn-principal:hover {
+    background: var(--rosa-hover);
+}
+
+.btn-secundario {
+    background: var(--blanco);
+    color: var(--rosa);
+    border: 2px solid var(--rosa);
+}
+
+.btn-secundario:hover {
+    background: var(--rosa);
+    color: var(--blanco);
+}
+
+.categorias {
+    margin: 40px 50px;
+    text-align: center;
+}
+
+.categorias h2 {
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.cat-card {
+    background: var(--blanco);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.cat-card img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    border-radius: 12px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cat-card:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.cat-card h3 {
+    padding: 15px 0;
+    font-size: 18px;
+}
+
+.contacto {
+    text-align: center;
+    margin: 50px 50px;
+    background: var(--blanco);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.contacto h2 {
+    margin-bottom: 20px;
+}
+
+.contacto p {
+    color: var(--texto-sec);
+    margin-bottom: 5px;
+}
+
+.grid.adopcion {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    justify-items: center;
+}
+
+.adopt-card {
+    position: relative;
+    width: 600px;
+    max-width: 800px;
+    text-align: center;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+    background: #fff;
+    transition: 0.3s;
+}
+
+.adopt-main img {
+    width: 100%;
+    aspect-ratio: 1 / 1; 
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.adopt-card:hover .adopt-main img {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.adopt-main h3 {
+    padding: 10px 0;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.adopt-main p {
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: #555;
+}
+
+.adopt-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.58);
+    padding: 200px;
+    box-sizing: border-box;
+    display: none;
+    overflow-y: auto;
+    text-align: center;
+}
+.adopt-info .btn-secundario {
+    display: inline-block;
+    padding: 10px 20px;
+    margin-top: 10px;
+    border-radius: 14px;
+    background: var(--rosa);
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.adopt-info .btn-secundario:hover {
+    background: var(--rosa-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 0 10px rgba(247,180,198,0.5);
+}
+.adopt-card:hover .adopt-info {
+    display: block;
+}
+
+.adopt-info p {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.tarjeta-hero {
+    background: linear-gradient(135deg, #fff3f4, #ffd1e1);
+    border-radius: 20px;
+    padding: 25px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    max-width: 700px; 
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.tarjeta {
+    background: #fff;
+    border-radius: 20px;
+    padding: 25px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.tarjeta form label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 500;
+}
+
+.tarjeta form input,
+.tarjeta form select,
+.tarjeta form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.tarjeta form textarea {
+    resize: vertical;
+}
+
+.btn-secundario {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #F8BBD0; 
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-secundario:hover {
+    background-color: #FADADD;
+}
+.grid.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+    justify-items: center;
+}
+
+.productos-card {
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+    cursor: pointer;
+    width: 500px;
+    max-width: 600x;
+    height: 520px;
+    text-align: center;
+    position: relative;
+}
+
+.productos-card img {
+    width: 410px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 12px;
+}
+
+.productos-card:hover img {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.productos-card h3 {
+    padding: 10px 0;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.productos-card p {
+    font-size: 15px;
+    margin: 3px 0;
+}
+
+.productos-card .btn-secundario {
+    display: inline-block;
+    margin: 10px 0 15px;
+    padding: 8px 12px;
+    background: var(--rosa);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.productos-card .btn-secundario:hover {
+    background: var(--rosa-hover);
+}
